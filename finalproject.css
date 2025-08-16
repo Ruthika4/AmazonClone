@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(231, 230, 230) ;
+}
+
+nav {
+    height: 65px;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: left;
+    
+}
+
+.logo-container {
+    height: inherit;
+    width: 10%;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.location-container {
+    height: inherit;
+    width: 15%;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding-top: 10px;
+}
+
+.search-container {
+    height: inherit;
+    width: 50%;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    padding-top: 10px;
+}
+
+.item-container {
+    height: inherit;
+    width: 35%;
+    /* border: 2px solid white; */
+    padding-top: 10px;
+}
+
+.location-container>.loc {
+    color: white;
+    font-size: larger;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.location-container .content {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+    align-items: start;
+}
+
+.location-container .content p:first-child {
+    font-size: 12px;
+    color: silver;
+    font-weight: lighter;
+}
+
+nav>.search-container>.content1 {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    background-color: silver;
+    color: rgb(89, 88, 88);
+    width: 50px;
+    height: 33px;
+    border-radius: 5px 0px 0px 5px;
+}
+
+nav>.search-container .content1>i:last-child {
+    font-size: small;
+
+}
+
+
+nav>.search-container .input1 input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 580px;
+    height: 33px;
+    border: none;
+    outline: none;
+}
+
+nav>.search-container .input1 input:focus {
+    border: 2px solid orange;
+}
+
+nav>.search-container>.search {
+    height: 33px;
+    background-color: orange;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 5px 5px 0;
+}
+
+nav>.search-container>.search>i {
+    font-size: large;
+}
+
+nav>.item-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+nav>.item-container>.flag {
+    height: inherit;
+    width: 15%;
+    /* border: 2px white solid; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+
+nav>.item-container>.account {
+    height: inherit;
+    width: 35%;
+    /* border: 2px white solid; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 10px;
+    margin-left: 20px;
+}
+
+nav>.item-container>.orders {
+    height: inherit;
+    width: 25%;
+    /* border: 2px white solid; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 10px;
+
+}
+
+nav>.item-container>.cart {
+    height: inherit;
+    width: 25%;
+    /* border: 2px white solid; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+nav>.item-container>.account>.list {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+}
+
+nav>.item-container>.flag>i:last-child {
+    font-size: small;
+}
+
+nav>.item-container>.cart>i {
+    font-size: 30px;
+}
+
+nav>.item-container>.account>p:first-child {
+    font-size: smaller;
+}
+
+nav>.item-container>.orders>p:first-child {
+    font-size: smaller;
+}
+
+
+.logo-container:hover,
+.location-container:hover,
+.search-container:hover,
+.item-container>.flag:hover,
+.item-container>.account:hover,
+.item-container>.orders:hover,
+.item-container>.cart:hover {
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+.links {
+    height: 35px;
+    background-color: rgb(48, 48, 48);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 5px;
+}
+
+.links div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.links div a {
+    color: white;
+    text-decoration: none;
+}
+
+.links div:hover {
+    height: inherit;
+    border: 2px solid white;
+    border-radius: 2px;
+}
+
+.links div i {
+    color: white;
+}
+
+.caret-down {
+    font-size: small;
+}
+
+.links>.bar {
+    height: inherit;
+    border: 2px solid white;
+    border-radius: 2px;
+}
+
+.corosel img {
+    margin-top: 15px;
+    width: 100vw;
+    height: 500px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+main {
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    /* padding: 10px; */
+    /* border: 3px solid black; */
+    gap: 15px;
+    /* box-shadow: 0 0 5px 5px gray; */
+}
+h2{
+    background-color: white;
+    width: 350px;
+     padding: 15px;
+}
+section {
+    margin-top: -15px;
+    display: grid;
+    grid-template-columns: auto auto;
+    height: 250px;
+    width: inherit;
+}
+
+.cards section div {
+    display: flex;
+    flex-direction: column;
+    background-color:white;
+    padding: 0px 15px 0px 15px;
+}
+
+.cards main a {
+    text-decoration: none;
+    padding:10px ;
+}
+.offers{
+    margin-top: 25px;
+    
+}
+.overflows{
+    margin-top: 15px;
+    margin-left: 57px;
+    margin-right: 55px;
+    width: inherit;
+    height: 300px ;
+    /* background-color: red; */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    gap: 20px;
+    background-color: white;
+   
+    
+}
+.overflows >h2{
+   background-color:white;
+   color: black;
+    /* margin-left: 57px; */
+    width: inherit;
+}
+.overflows .images-1{
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    overflow:auto;
+    scrollbar-width: none;
+}
+a{
+    text-decoration: none;
+     color: black;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(7, 14, 42);
+}
+.section2{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    color: white;
+    margin: 10px;
+    padding-left: 10px 20%;
+    height: 350px;
+    width: 100vw;
+    /* gap: 50px; */
+    /* background-color: red; */
+    border-bottom: 1px solid rgb(130, 130, 130);
+}
+h2{
+    background-color:  rgb(7, 14, 42);
+    font-size: bold;
+
+}
+.section2 div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    /* background-color: yellow; */
+}
+
+.section2 div a{
+    color: white;
+    padding-left: 20px;
+}
+
+.section3{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    height: 80px;
+    width: 100%;
+}
+.section3 .class1{
+    display: flex;
+    gap: 10px;
+}
+.section3 .class1 button{
+    padding: 4px 20px;
+    border:1px solid gray ;
+    background-color:  rgb(7, 14, 42);
+    color: white;
+    border-radius: 5px ;
+}
+.section3 .class1 .flag{
+    display: flex;
+    color: white;
+    gap: 10px;
+    border:1px solid gray ;
+    border-radius: 5px ;
+    justify-content: start;
+    padding: 5px;
+    padding-right: 20px;
+
+}
+main h2{
+    background-color: white;
+    color: black;
+}
